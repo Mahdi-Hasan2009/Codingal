@@ -1,0 +1,40 @@
+body{
+  background-color: blue;
+}
+.d{
+  font-family: Arial, Helvetica, sans-serif;
+  color: gold;
+  text-transform: capitalize;
+  text-shadow: 1.5px 1.5px orange;
+}
+.a{
+  color: aliceblue;
+  text-transform: capitalize;
+}
+.b{
+  text-transform: uppercase;
+  text-decoration: underline;
+  display: inline-block;
+  background-color: #828ab3
+}
+.c{
+  color: deepskyblue;
+}
+.e{
+  text-transform: uppercase;
+  color: chocolate;
+  text-decoration: underline;
+}
+.f{
+  color: #828ab3;
+}
+h3{
+  text-transform: capitalize;
+  color: gold;
+  transform: rotate(20deg);
+  display: inline-block;
+  transform-origin: left center;
+}
+h4{
+  color: chocolate;
+}

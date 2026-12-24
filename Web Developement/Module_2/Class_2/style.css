@@ -1,0 +1,85 @@
+*{
+  padding: 10px;
+}
+.c1{
+  border-radius: 20px;
+  background: linear-gradient(to right,purple,coral );
+}
+h1{
+  font-size: 50px;
+  color: azure;
+  text-align: center;
+  
+}
+p{
+  color: azure;
+  font-size: 20px; 
+}
+body{
+  background-color: lightcyan;
+}
+.c2{
+  background-color: cornflowerblue;
+  border-radius: 20px;
+}
+h2{
+  font-size: 30px;
+  color: coral;
+}
+/*Taken From AI*/
+
+.star{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  animation: twinkle 4s infinite ease-in-out;
+}
+
+ 
+/*@keyframes twinkle{
+  from { background-color: rgb(255, 0, 60); }
+  to   { background-color: white; }
+}*/
+/*@keyframes twinkle {
+  0% {background-color: rgb(255, 0, 60);}
+  33% {background-color: rgb(0, 200, 255);}
+  66% {background-color: rgb(255, 220, 0);}
+  100% {background-color: white;}
+}*/
+@keyframes twinkle {
+  0%, 100% {
+    background-color: rgb(255, 0, 60);
+    box-shadow: 0 0 15px rgb(255, 0, 60);
+    transform: scale(1);
+  }
+  15% {
+    background-color: rgb(0, 200, 255);
+    box-shadow: 0 0 20px rgb(0, 200, 255);
+    transform: scale(1.08);
+  }
+  30% {
+    background-color: rgb(255, 220, 0);
+    box-shadow: 0 0 15px rgb(255, 220, 0);
+    transform: scale(0.95);
+  }
+  45% {
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 25px rgb(255, 255, 255);
+    transform: scale(1.12);
+  }
+  60% {
+    background-color: rgb(180, 0, 255);
+    box-shadow: 0 0 18px rgb(180, 0, 255);
+    transform: scale(1);
+  }
+  75% {
+    background-color: rgb(0, 255, 130);
+    box-shadow: 0 0 20px rgb(0, 255, 130);
+    transform: scale(1.08);
+  }
+  90% {
+    background-color: rgb(255, 100, 0);
+    box-shadow: 0 0 15px rgb(255, 100, 0);
+    transform: scale(0.96);
+  }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+      padding: 10px;
+      text-align: center;
+    }
+    body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: rgb(250, 236, 218);
+    }
+    .container{
+      width: 400px;
+      
+
+    }
+    h1{
+      text-transform: capitalize;
+      color: chocolate;
+    }
+    .pr1{
+      background-color:rgb(252, 224, 173);
+      color: chocolate;
+    }
+    ul li:nth-child(3){
+      background-color: rgb(240, 233, 132);
+    }
+    ul>li{
+      background-color: rgb(251, 237, 219);
+      list-style: none;
+    }
+    .pr2::first-letter{
+      font-size: 220%;
+      font-weight: bold;
+      color: chocolate;
+    }
+    .orderbtn1{
+      color: white;
+      background-color: chocolate;
+      margin-right: 20px;
+      border: none;
+      transition-duration: 0.5s;
+    }
+    .orderbtn1:hover{
+      color: chocolate;
+      background-color: white;
+      border: 2px solid chocolate;
+    }
+    .morebtn2{
+      color: chocolate;
+      background-color: white;
+      border: 2px solid chocolate;
+    }
+    .morebtn2:hover{
+      color: white;
+      background-color: chocolate;
+      border: none;
+      transition-duration: 0.5s;
+    }
+  </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>my food menu</h1>
+      <br>
+      <p class="pr1">Pick your favourite dish and dig in!</p>
+      <ul>
+        <li>Pizza</li>
+        <li>Burger</li>
+        <li>Tacos--Chef's Special!</li>
+        <li>Noodles</li>
+        <li>Ice Cream</li>
+      </ul>
+      <p class="pr2">Every dish on this menu is made with love and loads of
+        flavor.</p>
+      <button class="orderbtn1">Order Now</button>
+      <button class="morebtn2">See More</button>
+    </div>
+
+  </body>
+</html>
