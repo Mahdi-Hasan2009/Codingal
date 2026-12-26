@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zoo rescue tracker</title>
+
+    <style>
+  body{
+    background-color: #f1fff0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 60px;
+    margin:30px;
+  }
+  .fixed{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background-color: rgb(26, 91, 26);
+    padding: 15px;
+    z-index: 1000;
+  }
+  h1{
+    text-align: center;
+    color: rgb(22, 78, 22);
+
+  }
+  h2{
+    color: rgb(45, 106, 79);
+  }
+  .animal{
+    background: #d8f3dc;
+    border: 2px solid #2d6a4f;
+    padding: 10px;
+    margin: 8px 0;
+    width: 220px;
+
+  }
+  .animal_moved{
+    position: relative;
+    left: 35px;
+    background: #38ac49;
+    border: 2px solid #2d6a4f;
+    padding: 10px;
+    margin: 8px 0;
+    width: 220px;
+
+  }
+  .relative2{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid #2d6a4f;
+    text-align: center;
+    padding: 20px;
+    width: 230px;
+    border-radius: 10px;
+
+  }
+  .absolute{
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: rgb(245, 139, 47);
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+
+  }
+  .sticky{
+    position: sticky;
+    top: 55px;
+    background: #2d6a4f;
+    color: white;
+    padding: 10px;
+    margin-top: 25px;
+    font-weight: bold;
+  }
+
+
+</style>
+  </head>
+  <body>
+    <div class="fixed">Zoo Rescue Alert - Emergency team active | Fixed</div>
+    <h1>Zoo Rescue Tracker</h1>
+    <div>
+      <h2>Static Positioning</h2>
+      <p>Static is the default position. Animal entries appear one below
+        another.</p>
+      <div class="animal">Lion - Resting zone</div>
+      <div class="animal">Elephant - Water zone</div>
+      <div class="animal">Penguin - Ice zone</div>
+    </div>
+    <div>
+      <h2>Relative Positioning</h2>
+      <p>The rescued animal entry moves slightly using</p>
+      <div class="animal">Giraffe - Checkup pending</div>
+      <div class="animal_moved">Rescued Koala - Safe</div>
+      <div class="animal">Zebra - Feeding zone</div>
+    </div>
+    <div>
+      <h2>Absolute Positioning</h2>
+      <p>The rescue tag is placed on the animal card using absolute
+        positioning.</p>
+      <div class="relative2">Panda <br>Medical check complete
+        <div class="absolute">SAFE</div>
+      </div>
+    </div>
+    <div>
+      <h2>Fixed Positioning</h2>
+      <p>The green rescue alert at the top stays fixed even when you scroll.</p>
+    </div>
+    <div>
+      <h2>Sticky Positioning</h2>
+      <div class="sticky">Rescue Zone Cases - Sticky</div>
+      <div class="animal">Tiger - Observation</div>
+      <div class="animal">Deer - Released</div>
+      <div class="animal">Owl - Night care</div>
+      <div class="animal">Turtle - Shell treatment</div>
+      <div class="animal">Rabbit - Healthy</div>
+      <div class="animal">Flamingo - Wing check</div>
+      <div class="animal">Monkey - Play area</div>
+      <div class="animal">Horse - Recovery stable</div>
+      <div class="animal">Rabbit - Healthy</div>
+    </div>
+
+  </body>
+</html>

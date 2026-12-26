@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 6 Docs Layout</title>
+  <!-- আপনার আগের ফাইলের Bootstrap 6 CSS লিংকটি এখানে রাখুন -->
+  <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous">
+  <style>
+    /* ডেস্কটপে সাইডবারটি ফিক্সড ও স্ক্রলযোগ্য রাখার জন্য */
+    @media (min-width: 1024px) {
+      .docs-sidebar {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        width: 260px;
+        flex-shrink: 0;
+        overflow-y: auto;
+      }
+    }
+    .code-box {
+      background-color: var(--bs-bg-1);
+      border: 1px solid var(--bs-border-color);
+      border-radius: var(--bs-radius-5);
+      padding: 1rem;
+      font-family: var(--bs-font-mono);
+      font-size: 0.875rem;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- মোবাইল স্ক্রিনের জন্য টগল বার -->
+  <header class="p-3 border-bottom d-flex align-items-center justify-content-between lg:d-none">
+    <span class="fw-bold">Bootstrap Docs</span>
+    <button class="btn-outline btn-sm" type="button" data-bs-toggle="drawer" data-bs-target="#docsSidebar">
+      ☰ Menu
+    </button>
+  </header>
+
+  <div class="d-flex">
+    <!-- বাম পাশের সাইডবার (Drawer + Nav) -->
+    <dialog id="docsSidebar" class="lg:drawer drawer-start border-end docs-sidebar">
+      <div class="drawer-header border-bottom">
+        <h5 class="drawer-title fw-bold">Documentation</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      
+      <div class="drawer-body p-4 w-100">
+        <nav class="nav flex-column gap-1 w-100">
+          <!-- সেকশন ১ -->
+          <span class="fw-semibold fs-xs text-uppercase fg-3 mt-1 mb-1 px-3">Getting Started</span>
+          <a class="nav-link justify-content-start active" href="#cdn">CDN Links</a>
+          <a class="nav-link justify-content-start" href="#starter">Starter Template</a>
+          <a class="nav-link justify-content-start" href="#variables">CSS Variables</a>
+
+          <!-- সেকশন ২ -->
+          <span class="fw-semibold fs-xs text-uppercase fg-3 mt-4 mb-1 px-3">Components</span>
+          <a class="nav-link justify-content-start" href="#cards">Cards</a>
+          <a class="nav-link justify-content-start" href="#drawer">Drawer</a>
+          <a class="nav-link justify-content-start" href="#buttons">Buttons</a>
+
+          <!-- সেকশন ৩ -->
+          <span class="fw-semibold fs-xs text-uppercase fg-3 mt-4 mb-1 px-3">Effects</span>
+          <a class="nav-link justify-content-start" href="#motion">
+            Motion <span class="badge badge-subtle theme-info ms-auto">New</span>
+          </a>
+          <a class="nav-link justify-content-start" href="#shadows">Shadows</a>
+        </nav>
+      </div>
+    </dialog>
+
+    <!-- ডান পাশের মূল কনটেন্ট এরিয়া -->
+    <main class="flex-fill p-4 md:p-8" style="max-width: 900px;">
+      
+      <!-- আর্টিকেল হেডার -->
+      <section id="cdn" class="mb-8">
+        <span class="badge badge-subtle theme-primary mb-2">v6.0.0-alpha.2</span>
+        <h1 class="mb-2">CDN Installation</h1>
+        <p class="fs-lg fg-2">
+          Include Bootstrap's CSS and JavaScript files via CDN without installing any local build tools.
+        </p>
+      </section>
+
+      <hr class="my-6">
+
+      <!-- কোড বক্স সেকশন -->
+      <section id="starter" class="mb-8">
+        <h3 class="mb-2">Primary CDN Links</h3>
+        <p class="fg-2 mb-4">
+          Copy and paste the stylesheet link into your <code>&lt;head&gt;</code> before all other stylesheets to load our CSS.
+        </p>
+
+        <div class="code-box mb-4">
+          <code>&lt;link href="https://jsdelivr.net" rel="stylesheet"&gt;</code>
+        </div>
+
+        <!-- ইনফো অ্যালার্ট (Bootstrap 6 Alert কম্পোনেন্ট) -->
+        <div class="alert theme-info mb-4" role="alert">
+          <div>
+            <strong class="d-block mb-1">Pro Tip:</strong>
+            Bootstrap 6 uses native CSS variables and <code>oklch()</code> colors, allowing instant theme customization without recompiling Sass.
+          </div>
+        </div>
+      </section>
+
+      <!-- কার্ড গ্রিড ডেমো সেকশন -->
+      <section id="cards" class="mb-8">
+        <h3 class="mb-2">Quick Overview</h3>
+        <p class="fg-2 mb-4">Explore the core building blocks included in this release:</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">Native Dialog &amp; Drawer</h5>
+              <p class="card-text fs-sm fg-2">Built directly on top of the HTML <code>&lt;dialog&gt;</code> element for better accessibility and keyboard support.</p>
+              <a href="#" class="btn-subtle btn-sm theme-primary">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title">CSS Grid Utilities</h5>
+              <p class="card-text fs-sm fg-2">Use <code>.grid</code> and <code>.grid-cols-*</code> classes with container queries for modern responsive layouts.</p>
+              <a href="#" class="btn-subtle btn-sm theme-success">View examples</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- আপনার আগের ফাইলের Bootstrap 6 JS Bundle লিংকটি এখানে রাখুন -->
+   <script type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous">
+  </script>
+</body>
+</html>
